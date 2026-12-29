@@ -1,0 +1,25 @@
+name: packing arena
+on: workflow_dispatch
+jobs:
+  t-in-square:
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    uses: Darkstorme697/PackingArena-Verify/.github/workflows/certify.yml@main
+    with:
+      family: tinsqu
+      n: 1
+      kind: optimal
+      proof: T_i_kvadrat.lean
+  x-in-square:
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    uses: Darkstorme697/PackingArena-Verify/.github/workflows/certify.yml@main
+    with:
+      family: xinsqu
+      n: 1
+      kind: optimal
+      proof: X_i_kvadrat.lean
